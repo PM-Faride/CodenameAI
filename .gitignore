@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/models/environment_v2
+/scenes/environment
+/models/character/new
+/models/character/old/walk.glb
+/models/resources
+/models/textures
+/models/subway/ENV04.glb
+/scenes/environment.tscn
+# فایل‌های حجیم که نمی‌خواهیم آپلود شوند
+largefile.zip
+videos/
+*.exe
+# فایل‌های سیستمی
+*.log
+*.tmp
+.DS_Store

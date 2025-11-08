@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://c0fi38i871odp"
+path.s3tc="res://.godot/imported/ENV04_Image_142.png-5953b24e7775a893589c7d09cdae736d.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "d449801bc7aeca3c830afdd2e57311ab"
+}
+
+[deps]
+
+source_file="res://models/subway/ENV04_Image_142.png"
+dest_files=["res://.godot/imported/ENV04_Image_142.png-5953b24e7775a893589c7d09cdae736d.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=8
+roughness/src_normal="res://models/subway/ENV04_Image_144.png"
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="bumpable_types" load_steps=2 format=3 uid="uid://covhrtap1t8xe"]
+
+[ext_resource type="Script" uid="uid://b4wei4s5tp2tt" path="res://scripts/bumpable_resource.gd" id="1_tvfv1"]
+
+[resource]
+script = ExtResource("1_tvfv1")
+lock_rotation_x = false
+lock_rotation_y = false
+lock_rotation_z = false
+lock_movement_x = false
+lock_movement_y = false
+lock_movement_z = false
+angular_damp = 0.5
+linear_damp = 0.6
+mass = 0.5
+friction = 0.2
+center_of_mass = Vector3(0.5, 0.5, 0.5)
+center_of_mass_mode = 1
+metadata/_custom_type_script = "uid://b4wei4s5tp2tt"
